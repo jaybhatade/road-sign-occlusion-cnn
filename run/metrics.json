@@ -1,0 +1,14 @@
+{
+  "seed": 42,
+  "epochs": 8,
+  "train_images": 26640,
+  "threshold": 0.5,
+  "test_views": 25260,
+  "sign_accuracy": 0.7775930324623911,
+  "occlusion_precision": 0.9552069122328332,
+  "occlusion_recall": 0.9978622327790974,
+  "true_positive": 12603,
+  "false_positive": 591,
+  "false_negative": 27,
+  "true_negative": 12039
+}
